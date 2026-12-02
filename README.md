@@ -40,11 +40,10 @@ Outside of that: chess, poker, sudoku, piano, and building apps for fun.
 ## Research
 
 - **Bayesian optimization @ CMU:** KSOS-BO beat Sobol, Differential Evolution and CMA-ES on 10 of 15 benchmarks, with 81% average simple-regret improvement.
-- - **ML @ Fermilab:** inverse design for quantum-transduction devices; raised simulated state fidelity from about 2% to about 70%.
-  - - **ML @ CERN:** real-time CNN anomaly detection at microsecond-scale inference latency.
-    - - **Quant research @ Delphi Terminal:** cross-exchange prediction-market datasets across 10+ exchanges.
-     
-      - ## Find me
-     
-      - [LinkedIn](https://www.linkedin.com/in/sahana-lydia-chandrakant-396aa1219/) · [OUTFT.](https://outft.app) · sahanac@andrew.cmu.edu
-      - 
+- **ML @ Fermilab:** inverse design for quantum-transduction devices; raised simulated state fidelity from about 2% to about 70%.
+- **ML @ CERN:** real-time CNN anomaly detection at microsecond-scale inference latency.
+- **Quant research @ Delphi Terminal:** cross-exchange prediction-market datasets across 10+ exchanges.
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/sahana-lydia-chandrakant-396aa1219/) · [OUTFT.](https://outft.app) · sahanac@andrew.cmu.edu
